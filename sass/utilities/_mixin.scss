@@ -1,0 +1,29 @@
+@use "./variables" as *;
+
+@mixin flex-center-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@mixin grid($columns, $rows: auto, $gap: 0) {
+  display: grid;
+  grid-template-columns: $columns;
+  grid-template-rows: $rows;
+  gap: $gap;
+}
+
+@mixin image-cover($position: center) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: $position;
+}
+
+@mixin title-lowercase($size, $weight: 700) {
+  font-size: $size;
+  font-weight: $weight;
+  color: $color-white;
+  text-transform: lowercase;
+  line-height: 1.05;
+}

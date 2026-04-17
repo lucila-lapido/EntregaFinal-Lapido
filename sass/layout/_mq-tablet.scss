@@ -1,0 +1,406 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixin" as *;
+
+@media (min-width: 768px) {
+  /* home */
+
+  .categorias-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .bloque-editorial-contenido {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* footer */
+
+  .footer-contenido {
+    grid-template-columns: repeat(3, 1fr);
+    align-items: start;
+  }
+}
+
+@media (max-width: 1199px) {
+  /* shop */
+
+  .shop-product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 991px) {
+  /* home */
+
+  .navbar .container {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    min-height: 52px;
+  }
+
+  .logo {
+    position: absolute;
+    top: 26px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin: 0;
+    z-index: 2;
+
+    img {
+      width: 120px;
+    }
+  }
+
+  .navbar-toggler {
+    order: 2;
+    margin-left: auto;
+  }
+
+  .navbar-collapse {
+    order: 3;
+    flex-basis: 100%;
+    width: 100%;
+    margin-top: 20px;
+    text-align: center;
+    background-color: $color-bg;
+    padding: 10px 0 6px;
+  }
+
+  .menu {
+    gap: 8px;
+
+    .nav-item {
+      margin-bottom: 4px;
+    }
+
+    .nav-link {
+      padding: 10px 0;
+      font-size: 1rem;
+    }
+  }
+
+  /* shop */
+
+  .shop-hero-banner {
+    min-height: 72vh;
+
+    img {
+      object-position: 38% top;
+    }
+  }
+
+  .shop-editorial-content {
+    grid-template-columns: 1fr;
+  }
+
+  .shop-editorial-image img {
+    height: 460px;
+  }
+
+  .shop-product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .shop-product-img img {
+    height: 300px;
+  }
+
+  /* colecciones */
+
+  .colecciones-hero {
+    padding: 90px 0 60px;
+
+    h1 {
+      font-size: 3rem;
+    }
+  }
+
+  .colecciones-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .coleccion-card,
+  .coleccion-card-large {
+    min-height: 460px;
+  }
+
+  .coleccion-dark-layers img,
+  .coleccion-urban-restraint img,
+  .coleccion-ritual-textures img {
+    object-position: center top;
+  }
+
+  .colecciones-manifesto-contenido {
+    grid-template-columns: 1fr;
+  }
+
+  /* nosotros */
+
+  .nosotros-contenido-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nosotros-hero {
+    padding: 110px 0 60px;
+
+    h1 {
+      font-size: 3rem;
+    }
+  }
+
+  .nosotros-texto h2,
+  .nosotros-cta h2 {
+    font-size: 2rem;
+  }
+
+  .nosotros-imagen-secundaria img {
+    height: 560px;
+  }
+
+  /* contacto */
+
+  .contacto-hero {
+    padding: 110px 0 60px;
+
+    h1 {
+      font-size: 3rem;
+    }
+  }
+
+  .contacto-info h2,
+  .contacto-cta h2 {
+    font-size: 2rem;
+  }
+
+  .contacto-info,
+  .contacto-form-box {
+    padding: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  /* home */
+
+  #carouselHome .carousel-item {
+    height: 70vh;
+
+    img {
+      object-position: top center;
+      animation: zoomBanner 5s ease-in-out infinite alternate;
+    }
+  }
+
+  .carousel-overlay {
+    align-items: center;
+  }
+
+  .carousel-texto {
+    max-width: 82%;
+    padding: 0 22px;
+    margin-top: -20px;
+
+    h1,
+    h2 {
+      font-size: 1.85rem;
+      line-height: 1.1;
+      margin-bottom: 12px;
+    }
+
+    p {
+      font-size: 0.92rem;
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+  }
+
+  .logo img {
+    width: 110px;
+  }
+
+  .titulo-seccion h2,
+  .editorial-texto h2 {
+    font-size: 1.8rem;
+  }
+
+  .producto-card img {
+    height: 320px;
+  }
+
+  .categoria-box {
+    min-height: 320px;
+  }
+
+  .editorial-imagen img {
+    height: 360px;
+  }
+
+  .destacados,
+  .categorias,
+  .bloque-editorial {
+    padding: 60px 0;
+  }
+
+  /* footer */
+
+  .footer-contenido {
+    text-align: center;
+    gap: 26px;
+    padding-bottom: 28px;
+  }
+
+  .footer h3,
+  .footer h4 {
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+  }
+
+  .footer-links {
+    ul {
+      padding-left: 0;
+    }
+
+    li {
+      list-style: none;
+    }
+  }
+
+  .footer p,
+  .footer a {
+    font-size: 0.92rem;
+    line-height: 1.6;
+  }
+
+  .footer-copy {
+    text-align: center;
+
+    p {
+      font-size: 0.82rem;
+    }
+  }
+
+  /* shop */
+
+  .shop-hero-banner {
+    min-height: 68vh;
+
+    img {
+      object-position: 20% top;
+    }
+  }
+
+  .shop-intro {
+    max-width: 92%;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 22px;
+  }
+
+  .shop-nav-links {
+    gap: 10px;
+
+    a {
+      padding: 9px 16px;
+      font-size: 0.8rem;
+    }
+  }
+
+  .shop-editorial {
+    padding: 70px 0;
+  }
+
+  .shop-editorial-image img {
+    height: 360px;
+  }
+
+  .shop-editorial-text h2 {
+    font-size: 1.9rem;
+  }
+
+  .shop-catalogo {
+    padding: 70px 0;
+  }
+
+  /* colecciones */
+
+  .colecciones-grid-section,
+  .colecciones-manifesto,
+  .colecciones-cta {
+    padding: 70px 0;
+  }
+
+  .colecciones-hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .colecciones-intro {
+    font-size: 0.95rem;
+  }
+
+  .coleccion-info {
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+
+    h2 {
+      font-size: 1.9rem;
+    }
+  }
+
+  .colecciones-cta-contenido h2,
+  .manifesto-texto h2 {
+    font-size: 1.9rem;
+  }
+
+  .coleccion-card,
+  .coleccion-card-large {
+    min-height: 380px;
+  }
+
+  /* nosotros */
+
+  .nosotros-contenido,
+  .nosotros-cta {
+    padding: 70px 0;
+  }
+
+  .nosotros-hero h1 {
+    font-size: 2.3rem;
+  }
+
+  .nosotros-hero p,
+  .nosotros-texto p,
+  .nosotros-cta p {
+    font-size: 0.95rem;
+  }
+
+  .nosotros-banner img {
+    height: 52vh;
+    object-position: center 18%;
+  }
+
+  .nosotros-imagen-secundaria img {
+    height: 420px;
+  }
+
+  /* contacto */
+
+  .contacto-contenido,
+  .contacto-cta {
+    padding: 70px 0;
+  }
+
+  .contacto-hero h1 {
+    font-size: 2.3rem;
+  }
+
+  .contacto-hero p,
+  .contacto-info p,
+  .contacto-cta p {
+    font-size: 0.95rem;
+  }
+
+  .contacto-info,
+  .contacto-form-box {
+    padding: 24px;
+  }
+}

@@ -1,0 +1,52 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixin" as *;
+
+@media (max-width: 576px) {
+  /* shop */
+
+  .shop-product-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .shop-product-img img {
+    height: 280px;
+  }
+
+  .shop-product-info {
+    padding: 18px 16px 20px;
+
+    h3 {
+      font-size: 1rem;
+    }
+  }
+
+  .shop-product-price,
+  .shop-product-size {
+    font-size: 0.9rem;
+  }
+
+  /* nosotros */
+
+  .nosotros-hero {
+    padding: 95px 0 50px;
+
+    h1 {
+      font-size: 2.4rem;
+    }
+  }
+
+  .nosotros-hero p,
+  .nosotros-texto p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .nosotros-texto h2 {
+    font-size: 2rem;
+  }
+
+  .nosotros-contenido {
+    padding: 65px 0;
+  }
+}

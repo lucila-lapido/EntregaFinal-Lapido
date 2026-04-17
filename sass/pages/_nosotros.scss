@@ -1,0 +1,105 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixin" as *;
+
+/* nosotros */
+
+.nosotros-hero {
+  padding: 130px 0 70px;
+  background-color: $color-bg;
+  text-align: center;
+
+  h1 {
+    @include title-lowercase(4rem);
+    margin-bottom: 18px;
+  }
+
+  p {
+    max-width: 760px;
+    margin: 0 auto;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: $color-text;
+  }
+}
+
+.nosotros-kicker {
+  display: inline-block;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18rem;
+  color: #9a9a9a;
+  margin-bottom: 16px;
+}
+
+.nosotros-banner {
+  background-color: $color-bg;
+
+  img {
+    width: 100%;
+    height: 88vh;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+}
+
+.nosotros-contenido {
+  padding: 100px 0;
+  background-color: $color-bg;
+}
+
+.nosotros-contenido-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.nosotros-texto {
+  h2 {
+    font-size: 2.6rem;
+    font-weight: 600;
+    text-transform: lowercase;
+    color: $color-white;
+    margin-bottom: 24px;
+    line-height: 1.1;
+  }
+
+  p {
+    font-size: 1rem;
+    line-height: 1.9;
+    color: $color-text;
+    margin-bottom: 18px;
+  }
+}
+
+.nosotros-imagen-secundaria img {
+  width: 100%;
+  height: 720px;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.nosotros-cta {
+  padding: 100px 0;
+  background-color: $color-bg-soft;
+  border-top: 1px solid $color-border;
+
+  h2 {
+    font-size: 2.4rem;
+    font-weight: 600;
+    text-transform: lowercase;
+    color: $color-white;
+    margin-bottom: 18px;
+    line-height: 1.15;
+  }
+
+  p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: $color-text;
+  }
+}
